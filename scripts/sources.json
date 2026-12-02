@@ -1,0 +1,193 @@
+{
+  "comment": "Where each public-domain work comes from and how its structure is read. Paths are fetched from the GITenberg mirror of Project Gutenberg at a pinned commit and must match sha256 exactly. Patterns are Python regular expressions matched against whole lines after decoding and stripping trailing whitespace.",
+  "works": [
+    {
+      "id": "time-machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "author_died": 1946,
+      "first_published": 1895,
+      "language": "en",
+      "lang_tag": "en-GB",
+      "kind": "novella",
+      "gutenberg_ebook": 35,
+      "mirror": {
+        "repo": "GITenberg/The-Time-Machine_35",
+        "commit": "154a5c628743bd7d35d1af0fc4bcc017f0e111e1",
+        "path": "35-0.txt"
+      },
+      "sha256": "0eb70818a4c7e2e04f91be807bad37ca5c1475cd51cec2a7b620c4db2b595ce4",
+      "encoding": "utf-8-sig",
+      "drop_ranges": [
+        [
+          "^CONTENTS$",
+          "^ I$"
+        ]
+      ],
+      "chapter_pattern": "^ ?([IVX]+|Epilogue)$",
+      "subtitle_after": "^ ?[IVX]+$",
+      "front_split_first": false,
+      "title_paragraphs": 3,
+      "expected_chapters": 17,
+      "rights_elsewhere": "H. G. Wells died in 1946. Public domain where copyright lasts the author's life plus 70 years or less (for example the United Kingdom and most of the European Union) since 1 January 2017. Some countries have longer terms, so check local law before relying on it elsewhere."
+    },
+    {
+      "id": "jekyll-and-hyde",
+      "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+      "author": "Robert Louis Stevenson",
+      "author_died": 1894,
+      "first_published": 1886,
+      "language": "en",
+      "lang_tag": "en-GB",
+      "kind": "novella",
+      "gutenberg_ebook": 43,
+      "mirror": {
+        "repo": "GITenberg/The-Strange-Case-of-Dr.-Jekyll-and-Mr.-Hyde_43",
+        "commit": "534f1e1d3193ffaf351570cf808e0ee6db70efe9",
+        "path": "43-0.txt"
+      },
+      "sha256": "31df0a9af1bce24ccbb5ab3ccb659603353accde5b7e40f7c5b887fb88173d48",
+      "encoding": "utf-8-sig",
+      "drop_ranges": [],
+      "chapter_titles": [
+        "STORY OF THE DOOR",
+        "SEARCH FOR MR. HYDE",
+        "DR. JEKYLL WAS QUITE AT EASE",
+        "THE CAREW MURDER CASE",
+        "INCIDENT OF THE LETTER",
+        "INCIDENT OF DR. LANYON",
+        "INCIDENT AT THE WINDOW",
+        "THE LAST NIGHT",
+        "DR. LANYON’S NARRATIVE",
+        "HENRY JEKYLL’S FULL STATEMENT OF THE CASE"
+      ],
+      "front_split_first": false,
+      "title_paragraphs": 2,
+      "expected_chapters": 10,
+      "rights_elsewhere": "Robert Louis Stevenson died in 1894. Public domain worldwide."
+    },
+    {
+      "id": "great-gatsby",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "author_died": 1940,
+      "first_published": 1925,
+      "language": "en",
+      "lang_tag": "en-US",
+      "kind": "novel",
+      "gutenberg_ebook": 64317,
+      "mirror": {
+        "repo": "GITenberg/The-Great-Gatsby_64317",
+        "commit": "ff8d64e9a718b516f33471e11c55c01cf7511241",
+        "path": "64317-0.txt"
+      },
+      "sha256": "a19a75567316527fb6cddaf28267e784acb475385eb6ae6987456786e87dbc64",
+      "encoding": "utf-8-sig",
+      "drop_ranges": [
+        [
+          "^\\s*Table of Contents$",
+          "^\\s*Once again$"
+        ]
+      ],
+      "chapter_pattern": "^\\s*[IVX]+$",
+      "front_split_first": true,
+      "title_paragraphs": 3,
+      "expected_chapters": 9,
+      "rights_elsewhere": "F. Scott Fitzgerald died in 1940. Public domain where copyright lasts the author's life plus 80 years or less (including the United Kingdom and the European Union) since 1 January 2021. Some countries have longer terms, so check local law before relying on it elsewhere."
+    },
+    {
+      "id": "the-awakening",
+      "title": "The Awakening",
+      "author": "Kate Chopin",
+      "author_died": 1904,
+      "first_published": 1899,
+      "language": "en",
+      "lang_tag": "en-US",
+      "kind": "novel",
+      "gutenberg_ebook": 160,
+      "mirror": {
+        "repo": "GITenberg/The-Awakening-and-Selected-Short-Stories_160",
+        "commit": "d4ef92ceddfb9aaef888413f6305b678a1ff687b",
+        "path": "160-0.txt"
+      },
+      "sha256": "a1e49e49210656da18f03222935b05f75f0c27c01097932822bac680e002bb60",
+      "encoding": "utf-8-sig",
+      "keep_from": "^THE AWAKENING$",
+      "keep_from_occurrence": 2,
+      "keep_until": "^BEYOND THE BAYOU$",
+      "drop_ranges": [],
+      "chapter_pattern": "^[IVXL]+$",
+      "front_split_first": false,
+      "title_paragraphs": 1,
+      "front_prepend": [
+        "by Kate Chopin"
+      ],
+      "expected_chapters": 39,
+      "rights_elsewhere": "Kate Chopin died in 1904. Public domain worldwide.",
+      "trim_trailing": "^\\*+$"
+    },
+    {
+      "id": "die-verwandlung",
+      "title": "Die Verwandlung",
+      "author": "Franz Kafka",
+      "author_died": 1924,
+      "first_published": 1915,
+      "language": "de",
+      "lang_tag": "de-DE",
+      "kind": "novella",
+      "gutenberg_ebook": 22367,
+      "mirror": {
+        "repo": "GITenberg/Die-Verwandlung_22367",
+        "commit": "dd2beec59176851bfb071689539d6091b3d95d11",
+        "path": "22367-8.txt"
+      },
+      "sha256": "fe91c871104780ce5a8fe3e12e79b757f6fb5ffa28ed83d6186e618fb3bf344a",
+      "encoding": "latin-1",
+      "drop_ranges": [
+        [
+          "^Produced by",
+          "^\\s*DIE VERWANDLUNG$"
+        ],
+        [
+          "^\\s*K\\sU\\sR\\sT",
+          "^I\\.$"
+        ]
+      ],
+      "chapter_pattern": "^[IVX]+\\.$",
+      "front_split_first": false,
+      "title_paragraphs": 3,
+      "expected_chapters": 3,
+      "rights_elsewhere": "Franz Kafka died in 1924. Public domain worldwide, including in countries with a term of the author's life plus 100 years since 1 January 2025."
+    },
+    {
+      "id": "lazarillo-de-tormes",
+      "title": "La vida de Lazarillo de Tormes y de sus fortunas y adversidades",
+      "author": "Anónimo",
+      "author_died": null,
+      "first_published": 1554,
+      "language": "es",
+      "lang_tag": "es-ES",
+      "kind": "novella",
+      "gutenberg_ebook": 320,
+      "mirror": {
+        "repo": "GITenberg/Vida-De-Lazarillo-De-Tormes-Y-De-Sus-Fortunas-Y-Adversidades_320",
+        "commit": "09ba92df115c1e3e287dbb84486bf98c041ff817",
+        "path": "320-8.txt"
+      },
+      "sha256": "6d3f78809cff6597b7b71f6396167e099034353089b4bee3dc2f3a35de2c078f",
+      "encoding": "latin-1",
+      "drop_ranges": [
+        [
+          "^Produced by",
+          "^LA VIDA DE LAZARILLO DE TORMES Y DE SUS FORTUNAS Y ADVERSIDADES$"
+        ]
+      ],
+      "chapter_pattern": "^(Prólogo|Tratado (Primero|Segundo|Tercero|Cuarto|Quinto|Sexto|Séptimo))$",
+      "subtitle_after": "^Tratado ",
+      "front_split_first": true,
+      "title_paragraphs": 3,
+      "expected_chapters": 8,
+      "rights_elsewhere": "Anonymous work first printed in 1554. Public domain worldwide."
+    }
+  ]
+}

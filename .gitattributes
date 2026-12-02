@@ -1,0 +1,4 @@
+# Manuscripts are fixtures: keep their bytes exactly as built, on every platform.
+*.txt -text
+*.docx binary
+manifest.json -text

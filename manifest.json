@@ -1,0 +1,1144 @@
+{
+  "works": [
+    {
+      "id": "time-machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "language": "en",
+      "kind": "novella",
+      "first_published": 1895,
+      "edition": {
+        "source": "Project Gutenberg",
+        "ebook": 35,
+        "gutenberg_url": "https://www.gutenberg.org/ebooks/35",
+        "release": "October 2, 2004",
+        "source_encoding": "UTF-8",
+        "fetched_from": "https://raw.githubusercontent.com/GITenberg/The-Time-Machine_35/154a5c628743bd7d35d1af0fc4bcc017f0e111e1/35-0.txt",
+        "mirror": "GITenberg (a GitHub mirror of Project Gutenberg kept by the Free Ebook Foundation), pinned to a commit"
+      },
+      "rights": {
+        "united_states": "Public domain in the United States: first published in 1895, more than 95 years ago.",
+        "elsewhere": "H. G. Wells died in 1946. Public domain where copyright lasts the author's life plus 70 years or less (for example the United Kingdom and most of the European Union) since 1 January 2017. Some countries have longer terms, so check local law before relying on it elsewhere.",
+        "normalized_files": "No copyright is claimed in the normalized TXT and DOCX. They carry no Project Gutenberg name or licence.",
+        "source_file": "The untouched source in source/ keeps the Project Gutenberg header and licence, which must stay with it if it is redistributed."
+      },
+      "counts": {
+        "words": 32544,
+        "chapter_words": 32468,
+        "chapters": 17,
+        "paragraphs": 342,
+        "characters": 179198
+      },
+      "chapters": [
+        {
+          "title": "I",
+          "words": 1683,
+          "paragraphs": 52,
+          "subtitle": "Introduction"
+        },
+        {
+          "title": "II",
+          "words": 1341,
+          "paragraphs": 26,
+          "subtitle": "The Machine"
+        },
+        {
+          "title": "III",
+          "words": 1997,
+          "paragraphs": 23,
+          "subtitle": "The Time Traveller Returns"
+        },
+        {
+          "title": "IV",
+          "words": 2103,
+          "paragraphs": 14,
+          "subtitle": "Time Travelling"
+        },
+        {
+          "title": "V",
+          "words": 1660,
+          "paragraphs": 13,
+          "subtitle": "In the Golden Age"
+        },
+        {
+          "title": "VI",
+          "words": 2203,
+          "paragraphs": 19,
+          "subtitle": "The Sunset of Mankind"
+        },
+        {
+          "title": "VII",
+          "words": 2330,
+          "paragraphs": 15,
+          "subtitle": "A Sudden Shock"
+        },
+        {
+          "title": "VIII",
+          "words": 4202,
+          "paragraphs": 26,
+          "subtitle": "Explanation"
+        },
+        {
+          "title": "IX",
+          "words": 2161,
+          "paragraphs": 13,
+          "subtitle": "The Morlocks"
+        },
+        {
+          "title": "X",
+          "words": 2530,
+          "paragraphs": 15,
+          "subtitle": "When Night Came"
+        },
+        {
+          "title": "XI",
+          "words": 2477,
+          "paragraphs": 14,
+          "subtitle": "The Palace of Green Porcelain"
+        },
+        {
+          "title": "XII",
+          "words": 2642,
+          "paragraphs": 17,
+          "subtitle": "In the Darkness"
+        },
+        {
+          "title": "XIII",
+          "words": 1071,
+          "paragraphs": 14,
+          "subtitle": "The Trap of the White Sphinx"
+        },
+        {
+          "title": "XIV",
+          "words": 1910,
+          "paragraphs": 12,
+          "subtitle": "The Further Vision"
+        },
+        {
+          "title": "XV",
+          "words": 481,
+          "paragraphs": 5,
+          "subtitle": "The Time Traveller’s Return"
+        },
+        {
+          "title": "XVI",
+          "words": 1393,
+          "paragraphs": 27,
+          "subtitle": "After the Story"
+        },
+        {
+          "title": "Epilogue",
+          "words": 284,
+          "paragraphs": 1
+        }
+      ],
+      "files": {
+        "source/35-0.txt": {
+          "path": "works/time-machine/source/35-0.txt",
+          "bytes": 204492,
+          "sha256": "0eb70818a4c7e2e04f91be807bad37ca5c1475cd51cec2a7b620c4db2b595ce4"
+        },
+        "time-machine.txt": {
+          "path": "works/time-machine/time-machine.txt",
+          "bytes": 180970,
+          "sha256": "1780033e46b14b04356e92a68774e85befc3c16e831915ae01354e4334683fe8"
+        },
+        "time-machine.docx": {
+          "path": "works/time-machine/time-machine.docx",
+          "bytes": 71441,
+          "sha256": "7da3acfd3fd654ace27dfc82fad6883c97c16fc11f29dc3268c2d7a4658b4f1a"
+        }
+      },
+      "transformations": [
+        "Decoded from the source encoding to Unicode and normalized to NFC; saved as UTF-8 without a byte-order mark, with LF line endings.",
+        "Removed the Project Gutenberg header, licence, trademark and footer, and the producer credit line. The untouched source, with its licence, is kept in source/.",
+        "Removed the transcriber's table of contents and any other ranges listed under drop_ranges in scripts/sources.json.",
+        "Joined hard-wrapped lines into paragraphs with single spaces and removed leading and trailing spaces from each line. A paragraph whose every line is indented (verse, dedications, centred title lines) keeps its line breaks.",
+        "Marked the work's title, subtitle and byline as Title and Subtitle, chapter headings as Heading 1 and chapter subtitles as Heading 2 in the DOCX. Heading wording is unchanged.",
+        "In the DOCX only, set _underscored_ spans (Project Gutenberg's italic convention) in italics without the underscores. The TXT keeps the underscores as written."
+      ]
+    },
+    {
+      "id": "jekyll-and-hyde",
+      "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+      "author": "Robert Louis Stevenson",
+      "language": "en",
+      "kind": "novella",
+      "first_published": 1886,
+      "edition": {
+        "source": "Project Gutenberg",
+        "ebook": 43,
+        "gutenberg_url": "https://www.gutenberg.org/ebooks/43",
+        "release": "October 31, 1992",
+        "source_encoding": "UTF-8",
+        "fetched_from": "https://raw.githubusercontent.com/GITenberg/The-Strange-Case-of-Dr.-Jekyll-and-Mr.-Hyde_43/534f1e1d3193ffaf351570cf808e0ee6db70efe9/43-0.txt",
+        "mirror": "GITenberg (a GitHub mirror of Project Gutenberg kept by the Free Ebook Foundation), pinned to a commit"
+      },
+      "rights": {
+        "united_states": "Public domain in the United States: first published in 1886, more than 95 years ago.",
+        "elsewhere": "Robert Louis Stevenson died in 1894. Public domain worldwide.",
+        "normalized_files": "No copyright is claimed in the normalized TXT and DOCX. They carry no Project Gutenberg name or licence.",
+        "source_file": "The untouched source in source/ keeps the Project Gutenberg header and licence, which must stay with it if it is redistributed."
+      },
+      "counts": {
+        "words": 25605,
+        "chapter_words": 25549,
+        "chapters": 10,
+        "paragraphs": 350,
+        "characters": 138548
+      },
+      "chapters": [
+        {
+          "title": "STORY OF THE DOOR",
+          "words": 2395,
+          "paragraphs": 28
+        },
+        {
+          "title": "SEARCH FOR MR. HYDE",
+          "words": 2938,
+          "paragraphs": 50
+        },
+        {
+          "title": "DR. JEKYLL WAS QUITE AT EASE",
+          "words": 793,
+          "paragraphs": 17
+        },
+        {
+          "title": "THE CAREW MURDER CASE",
+          "words": 1664,
+          "paragraphs": 18
+        },
+        {
+          "title": "INCIDENT OF THE LETTER",
+          "words": 1632,
+          "paragraphs": 38
+        },
+        {
+          "title": "INCIDENT OF DR. LANYON",
+          "words": 1490,
+          "paragraphs": 13
+        },
+        {
+          "title": "INCIDENT AT THE WINDOW",
+          "words": 550,
+          "paragraphs": 14
+        },
+        {
+          "title": "THE LAST NIGHT",
+          "words": 4361,
+          "paragraphs": 98
+        },
+        {
+          "title": "DR. LANYON’S NARRATIVE",
+          "words": 2794,
+          "paragraphs": 34
+        },
+        {
+          "title": "HENRY JEKYLL’S FULL STATEMENT OF THE CASE",
+          "words": 6932,
+          "paragraphs": 28
+        }
+      ],
+      "files": {
+        "source/43-0.txt": {
+          "path": "works/jekyll-and-hyde/source/43-0.txt",
+          "bytes": 163048,
+          "sha256": "31df0a9af1bce24ccbb5ab3ccb659603353accde5b7e40f7c5b887fb88173d48"
+        },
+        "jekyll-and-hyde.txt": {
+          "path": "works/jekyll-and-hyde/jekyll-and-hyde.txt",
+          "bytes": 140646,
+          "sha256": "1d1455e41507b5581f3b551d6d43192ae1f4e8ef5b9e6888f1d9666f3fcd36ad"
+        },
+        "jekyll-and-hyde.docx": {
+          "path": "works/jekyll-and-hyde/jekyll-and-hyde.docx",
+          "bytes": 57236,
+          "sha256": "a3ad527a6fccd845ed88d9a9238df7420417ef8df65ec832723613e98c1bea25"
+        }
+      },
+      "transformations": [
+        "Decoded from the source encoding to Unicode and normalized to NFC; saved as UTF-8 without a byte-order mark, with LF line endings.",
+        "Removed the Project Gutenberg header, licence, trademark and footer, and the producer credit line. The untouched source, with its licence, is kept in source/.",
+        "Removed the transcriber's table of contents and any other ranges listed under drop_ranges in scripts/sources.json.",
+        "Joined hard-wrapped lines into paragraphs with single spaces and removed leading and trailing spaces from each line. A paragraph whose every line is indented (verse, dedications, centred title lines) keeps its line breaks.",
+        "Marked the work's title, subtitle and byline as Title and Subtitle, chapter headings as Heading 1 and chapter subtitles as Heading 2 in the DOCX. Heading wording is unchanged.",
+        "In the DOCX only, set _underscored_ spans (Project Gutenberg's italic convention) in italics without the underscores. The TXT keeps the underscores as written."
+      ]
+    },
+    {
+      "id": "great-gatsby",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "language": "en",
+      "kind": "novel",
+      "first_published": 1925,
+      "edition": {
+        "source": "Project Gutenberg",
+        "ebook": 64317,
+        "gutenberg_url": "https://www.gutenberg.org/ebooks/64317",
+        "release": "January 17, 2021",
+        "source_encoding": "UTF-8",
+        "fetched_from": "https://raw.githubusercontent.com/GITenberg/The-Great-Gatsby_64317/ff8d64e9a718b516f33471e11c55c01cf7511241/64317-0.txt",
+        "mirror": "GITenberg (a GitHub mirror of Project Gutenberg kept by the Free Ebook Foundation), pinned to a commit"
+      },
+      "rights": {
+        "united_states": "Public domain in the United States: first published in 1925, more than 95 years ago.",
+        "elsewhere": "F. Scott Fitzgerald died in 1940. Public domain where copyright lasts the author's life plus 80 years or less (including the United Kingdom and the European Union) since 1 January 2021. Some countries have longer terms, so check local law before relying on it elsewhere.",
+        "normalized_files": "No copyright is claimed in the normalized TXT and DOCX. They carry no Project Gutenberg name or licence.",
+        "source_file": "The untouched source in source/ keeps the Project Gutenberg header and licence, which must stay with it if it is redistributed."
+      },
+      "counts": {
+        "words": 48448,
+        "chapter_words": 48395,
+        "chapters": 9,
+        "paragraphs": 1650,
+        "characters": 269799
+      },
+      "chapters": [
+        {
+          "title": "I",
+          "words": 5941,
+          "paragraphs": 154
+        },
+        {
+          "title": "II",
+          "words": 4292,
+          "paragraphs": 137
+        },
+        {
+          "title": "III",
+          "words": 5766,
+          "paragraphs": 172
+        },
+        {
+          "title": "IV",
+          "words": 5475,
+          "paragraphs": 174
+        },
+        {
+          "title": "V",
+          "words": 4251,
+          "paragraphs": 154
+        },
+        {
+          "title": "VI",
+          "words": 4056,
+          "paragraphs": 136
+        },
+        {
+          "title": "VII",
+          "words": 8799,
+          "paragraphs": 419
+        },
+        {
+          "title": "VIII",
+          "words": 4562,
+          "paragraphs": 120
+        },
+        {
+          "title": "IX",
+          "words": 5253,
+          "paragraphs": 169
+        }
+      ],
+      "files": {
+        "source/64317-0.txt": {
+          "path": "works/great-gatsby/source/64317-0.txt",
+          "bytes": 306029,
+          "sha256": "a19a75567316527fb6cddaf28267e784acb475385eb6ae6987456786e87dbc64"
+        },
+        "great-gatsby.txt": {
+          "path": "works/great-gatsby/great-gatsby.txt",
+          "bytes": 279361,
+          "sha256": "fa440328933f6b4b183f58df298cacf11b4504bf577405b9fe4676ab92945131"
+        },
+        "great-gatsby.docx": {
+          "path": "works/great-gatsby/great-gatsby.docx",
+          "bytes": 112874,
+          "sha256": "db9de66aa271e326dc9985a7d6a715f4fcb4c8e41485aa0620588b17e61b35ef"
+        }
+      },
+      "transformations": [
+        "Decoded from the source encoding to Unicode and normalized to NFC; saved as UTF-8 without a byte-order mark, with LF line endings.",
+        "Removed the Project Gutenberg header, licence, trademark and footer, and the producer credit line. The untouched source, with its licence, is kept in source/.",
+        "Removed the transcriber's table of contents and any other ranges listed under drop_ranges in scripts/sources.json.",
+        "Joined hard-wrapped lines into paragraphs with single spaces and removed leading and trailing spaces from each line. A paragraph whose every line is indented (verse, dedications, centred title lines) keeps its line breaks.",
+        "Marked the work's title, subtitle and byline as Title and Subtitle, chapter headings as Heading 1 and chapter subtitles as Heading 2 in the DOCX. Heading wording is unchanged.",
+        "In the DOCX only, set _underscored_ spans (Project Gutenberg's italic convention) in italics without the underscores. The TXT keeps the underscores as written."
+      ]
+    },
+    {
+      "id": "the-awakening",
+      "title": "The Awakening",
+      "author": "Kate Chopin",
+      "language": "en",
+      "kind": "novel",
+      "first_published": 1899,
+      "edition": {
+        "source": "Project Gutenberg",
+        "ebook": 160,
+        "gutenberg_url": "https://www.gutenberg.org/ebooks/160",
+        "release": "March 11, 2006",
+        "source_encoding": "UTF-8",
+        "fetched_from": "https://raw.githubusercontent.com/GITenberg/The-Awakening-and-Selected-Short-Stories_160/d4ef92ceddfb9aaef888413f6305b678a1ff687b/160-0.txt",
+        "mirror": "GITenberg (a GitHub mirror of Project Gutenberg kept by the Free Ebook Foundation), pinned to a commit"
+      },
+      "rights": {
+        "united_states": "Public domain in the United States: first published in 1899, more than 95 years ago.",
+        "elsewhere": "Kate Chopin died in 1904. Public domain worldwide.",
+        "normalized_files": "No copyright is claimed in the normalized TXT and DOCX. They carry no Project Gutenberg name or licence.",
+        "source_file": "The untouched source in source/ keeps the Project Gutenberg header and licence, which must stay with it if it is redistributed."
+      },
+      "counts": {
+        "words": 49720,
+        "chapter_words": 49676,
+        "chapters": 39,
+        "paragraphs": 1107,
+        "characters": 280182
+      },
+      "chapters": [
+        {
+          "title": "I",
+          "words": 1004,
+          "paragraphs": 17
+        },
+        {
+          "title": "II",
+          "words": 624,
+          "paragraphs": 11
+        },
+        {
+          "title": "III",
+          "words": 1158,
+          "paragraphs": 19
+        },
+        {
+          "title": "IV",
+          "words": 1075,
+          "paragraphs": 13
+        },
+        {
+          "title": "V",
+          "words": 1186,
+          "paragraphs": 26
+        },
+        {
+          "title": "VI",
+          "words": 249,
+          "paragraphs": 7
+        },
+        {
+          "title": "VII",
+          "words": 2571,
+          "paragraphs": 35
+        },
+        {
+          "title": "VIII",
+          "words": 1328,
+          "paragraphs": 38
+        },
+        {
+          "title": "IX",
+          "words": 1729,
+          "paragraphs": 26
+        },
+        {
+          "title": "X",
+          "words": 1716,
+          "paragraphs": 50
+        },
+        {
+          "title": "XI",
+          "words": 684,
+          "paragraphs": 22
+        },
+        {
+          "title": "XII",
+          "words": 1314,
+          "paragraphs": 41
+        },
+        {
+          "title": "XIII",
+          "words": 1734,
+          "paragraphs": 33
+        },
+        {
+          "title": "XIV",
+          "words": 633,
+          "paragraphs": 12
+        },
+        {
+          "title": "XV",
+          "words": 2124,
+          "paragraphs": 56
+        },
+        {
+          "title": "XVI",
+          "words": 1743,
+          "paragraphs": 30
+        },
+        {
+          "title": "XVII",
+          "words": 1550,
+          "paragraphs": 36
+        },
+        {
+          "title": "XVIII",
+          "words": 1562,
+          "paragraphs": 23
+        },
+        {
+          "title": "XIX",
+          "words": 729,
+          "paragraphs": 13
+        },
+        {
+          "title": "XX",
+          "words": 1476,
+          "paragraphs": 17
+        },
+        {
+          "title": "XXI",
+          "words": 1225,
+          "paragraphs": 42
+        },
+        {
+          "title": "XXII",
+          "words": 1184,
+          "paragraphs": 32
+        },
+        {
+          "title": "XXIII",
+          "words": 1664,
+          "paragraphs": 19
+        },
+        {
+          "title": "XXIV",
+          "words": 993,
+          "paragraphs": 13
+        },
+        {
+          "title": "XXV",
+          "words": 2063,
+          "paragraphs": 36
+        },
+        {
+          "title": "XXVI",
+          "words": 1968,
+          "paragraphs": 44
+        },
+        {
+          "title": "XXVII",
+          "words": 549,
+          "paragraphs": 19
+        },
+        {
+          "title": "XXVIII",
+          "words": 169,
+          "paragraphs": 1
+        },
+        {
+          "title": "XXIX",
+          "words": 838,
+          "paragraphs": 24
+        },
+        {
+          "title": "XXX",
+          "words": 2122,
+          "paragraphs": 42
+        },
+        {
+          "title": "XXXI",
+          "words": 735,
+          "paragraphs": 27
+        },
+        {
+          "title": "XXXII",
+          "words": 920,
+          "paragraphs": 12
+        },
+        {
+          "title": "XXXIII",
+          "words": 2270,
+          "paragraphs": 58
+        },
+        {
+          "title": "XXXIV",
+          "words": 1082,
+          "paragraphs": 46
+        },
+        {
+          "title": "XXXV",
+          "words": 753,
+          "paragraphs": 13
+        },
+        {
+          "title": "XXXVI",
+          "words": 1838,
+          "paragraphs": 51
+        },
+        {
+          "title": "XXXVII",
+          "words": 727,
+          "paragraphs": 12
+        },
+        {
+          "title": "XXXVIII",
+          "words": 912,
+          "paragraphs": 18
+        },
+        {
+          "title": "XXXIX",
+          "words": 1475,
+          "paragraphs": 32
+        }
+      ],
+      "files": {
+        "source/160-0.txt": {
+          "path": "works/the-awakening/source/160-0.txt",
+          "bytes": 390558,
+          "sha256": "a1e49e49210656da18f03222935b05f75f0c27c01097932822bac680e002bb60"
+        },
+        "the-awakening.txt": {
+          "path": "works/the-awakening/the-awakening.txt",
+          "bytes": 283292,
+          "sha256": "9288febfe3e854eebc4fae6eb39f782cac693e75b6d400fdd04a9b5fce3387f6"
+        },
+        "the-awakening.docx": {
+          "path": "works/the-awakening/the-awakening.docx",
+          "bytes": 110175,
+          "sha256": "ada2640eadefa0d88bcc5b0d567d6eddbf842f21770762e7725464daa2278bea"
+        }
+      },
+      "transformations": [
+        "Decoded from the source encoding to Unicode and normalized to NFC; saved as UTF-8 without a byte-order mark, with LF line endings.",
+        "Removed the Project Gutenberg header, licence, trademark and footer, and the producer credit line. The untouched source, with its licence, is kept in source/.",
+        "Removed the transcriber's table of contents and any other ranges listed under drop_ranges in scripts/sources.json.",
+        "Joined hard-wrapped lines into paragraphs with single spaces and removed leading and trailing spaces from each line. A paragraph whose every line is indented (verse, dedications, centred title lines) keeps its line breaks.",
+        "Marked the work's title, subtitle and byline as Title and Subtitle, chapter headings as Heading 1 and chapter subtitles as Heading 2 in the DOCX. Heading wording is unchanged.",
+        "In the DOCX only, set _underscored_ spans (Project Gutenberg's italic convention) in italics without the underscores. The TXT keeps the underscores as written."
+      ]
+    },
+    {
+      "id": "die-verwandlung",
+      "title": "Die Verwandlung",
+      "author": "Franz Kafka",
+      "language": "de",
+      "kind": "novella",
+      "first_published": 1915,
+      "edition": {
+        "source": "Project Gutenberg",
+        "ebook": 22367,
+        "gutenberg_url": "https://www.gutenberg.org/ebooks/22367",
+        "release": "August 21, 2007",
+        "source_encoding": "ISO-8859-1",
+        "fetched_from": "https://raw.githubusercontent.com/GITenberg/Die-Verwandlung_22367/dd2beec59176851bfb071689539d6091b3d95d11/22367-8.txt",
+        "mirror": "GITenberg (a GitHub mirror of Project Gutenberg kept by the Free Ebook Foundation), pinned to a commit"
+      },
+      "rights": {
+        "united_states": "Public domain in the United States: first published in 1915, more than 95 years ago.",
+        "elsewhere": "Franz Kafka died in 1924. Public domain worldwide, including in countries with a term of the author's life plus 100 years since 1 January 2025.",
+        "normalized_files": "No copyright is claimed in the normalized TXT and DOCX. They carry no Project Gutenberg name or licence.",
+        "source_file": "The untouched source in source/ keeps the Project Gutenberg header and licence, which must stay with it if it is redistributed."
+      },
+      "counts": {
+        "words": 19156,
+        "chapter_words": 19148,
+        "chapters": 3,
+        "paragraphs": 103,
+        "characters": 121161
+      },
+      "chapters": [
+        {
+          "title": "I.",
+          "words": 6104,
+          "paragraphs": 30
+        },
+        {
+          "title": "II.",
+          "words": 6663,
+          "paragraphs": 29
+        },
+        {
+          "title": "III.",
+          "words": 6381,
+          "paragraphs": 38
+        }
+      ],
+      "files": {
+        "source/22367-8.txt": {
+          "path": "works/die-verwandlung/source/22367-8.txt",
+          "bytes": 143353,
+          "sha256": "fe91c871104780ce5a8fe3e12e79b757f6fb5ffa28ed83d6186e618fb3bf344a"
+        },
+        "die-verwandlung.txt": {
+          "path": "works/die-verwandlung/die-verwandlung.txt",
+          "bytes": 123631,
+          "sha256": "579e60532eb542ac0389eea8769fa0415f06cc02ddaa58cce69655d40725f277"
+        },
+        "die-verwandlung.docx": {
+          "path": "works/die-verwandlung/die-verwandlung.docx",
+          "bytes": 47994,
+          "sha256": "1c857345cb138b17e40fa5d66501f4098e3610ead815bd5fd3657f010fc9f281"
+        }
+      },
+      "transformations": [
+        "Decoded from the source encoding to Unicode and normalized to NFC; saved as UTF-8 without a byte-order mark, with LF line endings.",
+        "Removed the Project Gutenberg header, licence, trademark and footer, and the producer credit line. The untouched source, with its licence, is kept in source/.",
+        "Removed the transcriber's table of contents and any other ranges listed under drop_ranges in scripts/sources.json.",
+        "Joined hard-wrapped lines into paragraphs with single spaces and removed leading and trailing spaces from each line. A paragraph whose every line is indented (verse, dedications, centred title lines) keeps its line breaks.",
+        "Marked the work's title, subtitle and byline as Title and Subtitle, chapter headings as Heading 1 and chapter subtitles as Heading 2 in the DOCX. Heading wording is unchanged.",
+        "In the DOCX only, set _underscored_ spans (Project Gutenberg's italic convention) in italics without the underscores. The TXT keeps the underscores as written."
+      ]
+    },
+    {
+      "id": "lazarillo-de-tormes",
+      "title": "La vida de Lazarillo de Tormes y de sus fortunas y adversidades",
+      "author": "Anónimo",
+      "language": "es",
+      "kind": "novella",
+      "first_published": 1554,
+      "edition": {
+        "source": "Project Gutenberg",
+        "ebook": 320,
+        "gutenberg_url": "https://www.gutenberg.org/ebooks/320",
+        "release": "September, 1995",
+        "source_encoding": "ISO-8859-1",
+        "fetched_from": "https://raw.githubusercontent.com/GITenberg/Vida-De-Lazarillo-De-Tormes-Y-De-Sus-Fortunas-Y-Adversidades_320/09ba92df115c1e3e287dbb84486bf98c041ff817/320-8.txt",
+        "mirror": "GITenberg (a GitHub mirror of Project Gutenberg kept by the Free Ebook Foundation), pinned to a commit"
+      },
+      "rights": {
+        "united_states": "Public domain in the United States: first published in 1554, more than 95 years ago.",
+        "elsewhere": "Anonymous work first printed in 1554. Public domain worldwide.",
+        "normalized_files": "No copyright is claimed in the normalized TXT and DOCX. They carry no Project Gutenberg name or licence.",
+        "source_file": "The untouched source in source/ keeps the Project Gutenberg header and licence, which must stay with it if it is redistributed."
+      },
+      "counts": {
+        "words": 20098,
+        "chapter_words": 19959,
+        "chapters": 8,
+        "paragraphs": 361,
+        "characters": 106511
+      },
+      "chapters": [
+        {
+          "title": "Prólogo",
+          "words": 442,
+          "paragraphs": 3
+        },
+        {
+          "title": "Tratado Primero",
+          "words": 4739,
+          "paragraphs": 84,
+          "subtitle": "Cuenta Lázaro su vida, y cuyo hijo fue"
+        },
+        {
+          "title": "Tratado Segundo",
+          "words": 3990,
+          "paragraphs": 63,
+          "subtitle": "Cómo Lázaro se asentó con un clérigo, y de las cosas que con él pasó"
+        },
+        {
+          "title": "Tratado Tercero",
+          "words": 6301,
+          "paragraphs": 132,
+          "subtitle": "Cómo Lázaro se asentó con un escudero, y de lo que le acaeció con él"
+        },
+        {
+          "title": "Tratado Cuarto",
+          "words": 95,
+          "paragraphs": 1,
+          "subtitle": "Cómo Lázaro se asentó con un fraile de la Merced, y de lo que le acaeció con él"
+        },
+        {
+          "title": "Tratado Quinto",
+          "words": 3185,
+          "paragraphs": 42,
+          "subtitle": "Cómo Lázaro se asentó con un buldero, y de las cosas que con él pasó"
+        },
+        {
+          "title": "Tratado Sexto",
+          "words": 192,
+          "paragraphs": 4,
+          "subtitle": "Cómo Lázaro se asentó con un capellán, y lo que con él pasó"
+        },
+        {
+          "title": "Tratado Séptimo",
+          "words": 1015,
+          "paragraphs": 12,
+          "subtitle": "Cómo Lázaro se asentó con un alguacil, y de lo que le acaeció con él"
+        }
+      ],
+      "files": {
+        "source/320-8.txt": {
+          "path": "works/lazarillo-de-tormes/source/320-8.txt",
+          "bytes": 128763,
+          "sha256": "6d3f78809cff6597b7b71f6396167e099034353089b4bee3dc2f3a35de2c078f"
+        },
+        "lazarillo-de-tormes.txt": {
+          "path": "works/lazarillo-de-tormes/lazarillo-de-tormes.txt",
+          "bytes": 109177,
+          "sha256": "340232e4069811f085302ff8df70a7dad6dce57bc8b7fea040d6548ecbbe88c5"
+        },
+        "lazarillo-de-tormes.docx": {
+          "path": "works/lazarillo-de-tormes/lazarillo-de-tormes.docx",
+          "bytes": 45630,
+          "sha256": "0b1dd2db8a515b6887844571fc5125a7693e66a0680c700a67e0d52ba74b2734"
+        }
+      },
+      "transformations": [
+        "Decoded from the source encoding to Unicode and normalized to NFC; saved as UTF-8 without a byte-order mark, with LF line endings.",
+        "Removed the Project Gutenberg header, licence, trademark and footer, and the producer credit line. The untouched source, with its licence, is kept in source/.",
+        "Removed the transcriber's table of contents and any other ranges listed under drop_ranges in scripts/sources.json.",
+        "Joined hard-wrapped lines into paragraphs with single spaces and removed leading and trailing spaces from each line. A paragraph whose every line is indented (verse, dedications, centred title lines) keeps its line breaks.",
+        "Marked the work's title, subtitle and byline as Title and Subtitle, chapter headings as Heading 1 and chapter subtitles as Heading 2 in the DOCX. Heading wording is unchanged.",
+        "In the DOCX only, set _underscored_ spans (Project Gutenberg's italic convention) in italics without the underscores. The TXT keeps the underscores as written."
+      ]
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "synthetic-25k",
+      "seed": 25,
+      "generator_version": 1,
+      "counts": {
+        "words": 25000,
+        "chapters": 13,
+        "parts": 0,
+        "paragraphs": 182,
+        "characters": 160831,
+        "longest_paragraph_words": 2000
+      },
+      "features": {
+        "exact_duplicate_headings": [
+          "Chapter 7: Interlude"
+        ],
+        "repeated_titles": [
+          "Interlude"
+        ],
+        "unicode_samples": [
+          "latin-accents",
+          "decomposed-accent",
+          "greek",
+          "cyrillic",
+          "cjk",
+          "right-to-left",
+          "emoji",
+          "emoji-zwj",
+          "soft-hyphen",
+          "no-break-space",
+          "zero-width-space",
+          "typography",
+          "ligature",
+          "supplementary-plane"
+        ],
+        "heading_levels": "Chapter = Heading 1",
+        "txt_heading_lines": "Lines that start with “Chapter ” or “Part ”"
+      },
+      "files": {
+        "synthetic-25k.txt": {
+          "path": "synthetic/synthetic-25k.txt",
+          "bytes": 161710,
+          "sha256": "b8b08327dfbdc6c015937b59fa2e46e28db19c3be2d13e78bf0ebd9fe5427dc2"
+        },
+        "synthetic-25k.docx": {
+          "path": "synthetic/synthetic-25k.docx",
+          "bytes": 78153,
+          "sha256": "ea331dbabd24526640feb318a0abc6c348217230d0dbaf50917dd2a23778a55a"
+        }
+      }
+    },
+    {
+      "id": "synthetic-50k",
+      "seed": 50,
+      "generator_version": 1,
+      "counts": {
+        "words": 50000,
+        "chapters": 31,
+        "parts": 0,
+        "paragraphs": 388,
+        "characters": 323191,
+        "longest_paragraph_words": 5000
+      },
+      "features": {
+        "exact_duplicate_headings": [
+          "Chapter 16: The Mirror Winter"
+        ],
+        "repeated_titles": [
+          "Interlude",
+          "The Bridge Crossing",
+          "The Mirror Winter"
+        ],
+        "unicode_samples": [
+          "latin-accents",
+          "decomposed-accent",
+          "greek",
+          "cyrillic",
+          "cjk",
+          "right-to-left",
+          "emoji",
+          "emoji-zwj",
+          "soft-hyphen",
+          "no-break-space",
+          "zero-width-space",
+          "typography",
+          "ligature",
+          "supplementary-plane"
+        ],
+        "heading_levels": "Chapter = Heading 1",
+        "txt_heading_lines": "Lines that start with “Chapter ” or “Part ”"
+      },
+      "files": {
+        "synthetic-50k.txt": {
+          "path": "synthetic/synthetic-50k.txt",
+          "bytes": 324830,
+          "sha256": "136e6d5dbc07e6dc7bcfbd87ceb57c9ede8d3218613e6dfd1fa41f2414a5f44f"
+        },
+        "synthetic-50k.docx": {
+          "path": "synthetic/synthetic-50k.docx",
+          "bytes": 153317,
+          "sha256": "b6a05f9041446e7028a0325ecdfacf6fefd0fa109a6eb98521a037bcc890c5c3"
+        }
+      }
+    },
+    {
+      "id": "synthetic-100k",
+      "seed": 100,
+      "generator_version": 1,
+      "counts": {
+        "words": 100000,
+        "chapters": 3,
+        "parts": 0,
+        "paragraphs": 597,
+        "characters": 645525,
+        "longest_paragraph_words": 12000
+      },
+      "features": {
+        "exact_duplicate_headings": [],
+        "repeated_titles": [],
+        "unicode_samples": [
+          "latin-accents",
+          "decomposed-accent",
+          "greek",
+          "cyrillic",
+          "cjk",
+          "right-to-left",
+          "emoji",
+          "emoji-zwj",
+          "soft-hyphen",
+          "no-break-space",
+          "zero-width-space",
+          "typography",
+          "ligature",
+          "supplementary-plane"
+        ],
+        "heading_levels": "Chapter = Heading 1",
+        "txt_heading_lines": "Lines that start with “Chapter ” or “Part ”"
+      },
+      "files": {
+        "synthetic-100k.txt": {
+          "path": "synthetic/synthetic-100k.txt",
+          "bytes": 648637,
+          "sha256": "5265196d0c174169629927e064410fd79787fc67fd2690da48b9cf20a5d35d1e"
+        },
+        "synthetic-100k.docx": {
+          "path": "synthetic/synthetic-100k.docx",
+          "bytes": 300441,
+          "sha256": "458733ec600143f370b09113e4d1c5d72378bc05aea3da510ced4d79442f6c10"
+        }
+      }
+    },
+    {
+      "id": "synthetic-250k",
+      "seed": 250,
+      "generator_version": 1,
+      "counts": {
+        "words": 250000,
+        "chapters": 121,
+        "parts": 5,
+        "paragraphs": 1800,
+        "characters": 1613070,
+        "longest_paragraph_words": 20000
+      },
+      "features": {
+        "exact_duplicate_headings": [
+          "Chapter 61: The Tide Harbour"
+        ],
+        "repeated_titles": [
+          "Interlude",
+          "The Harbour Winter",
+          "The Kitchen Orchard",
+          "The Lantern Signal",
+          "The Ledger Archive",
+          "The Lighthouse Letters",
+          "The Mirror Winter",
+          "The Return Archive",
+          "The Return Return",
+          "The Tide Harbour"
+        ],
+        "unicode_samples": [
+          "latin-accents",
+          "decomposed-accent",
+          "greek",
+          "cyrillic",
+          "cjk",
+          "right-to-left",
+          "emoji",
+          "emoji-zwj",
+          "soft-hyphen",
+          "no-break-space",
+          "zero-width-space",
+          "typography",
+          "ligature",
+          "supplementary-plane"
+        ],
+        "heading_levels": "Part = Heading 1, Chapter = Heading 2",
+        "txt_heading_lines": "Lines that start with “Chapter ” or “Part ”"
+      },
+      "files": {
+        "synthetic-250k.txt": {
+          "path": "synthetic/synthetic-250k.txt",
+          "bytes": 1621247,
+          "sha256": "32ca7aa57a83e9b0e3bc9614aaad099b11c3d0f4eeb0b1e64aa6c6e7ca61ef4d"
+        },
+        "synthetic-250k.docx": {
+          "path": "synthetic/synthetic-250k.docx",
+          "bytes": 747570,
+          "sha256": "e18728c2b4b6e3c356c57b14ec4962922681d4a5ba02a117ade54d5d835d2f3f"
+        }
+      }
+    },
+    {
+      "id": "synthetic-1m",
+      "seed": 1000,
+      "generator_version": 1,
+      "counts": {
+        "words": 1000000,
+        "chapters": 401,
+        "parts": 0,
+        "paragraphs": 7246,
+        "characters": 6449292,
+        "longest_paragraph_words": 50000
+      },
+      "features": {
+        "exact_duplicate_headings": [
+          "Chapter 201: The Lighthouse Lantern"
+        ],
+        "repeated_titles": [
+          "Interlude",
+          "The Archive Crossing",
+          "The Archive Garden",
+          "The Bridge Harbour",
+          "The Bridge Lighthouse",
+          "The Bridge Quarry",
+          "The Bridge Signal",
+          "The Crossing Lighthouse",
+          "The Crossing Signal",
+          "The Ferry Bridge",
+          "The Ferry Crossing",
+          "The Ferry Garden",
+          "The Ferry Mirror",
+          "The Ferry Orchard",
+          "The Ferry Signal",
+          "The Ferry Station",
+          "The Garden Lantern",
+          "The Garden Ledger",
+          "The Garden Lighthouse",
+          "The Garden Orchard",
+          "The Garden Station",
+          "The Garden Tide",
+          "The Harbour Crossing",
+          "The Harbour Kitchen",
+          "The Kitchen Ferry",
+          "The Kitchen Ledger",
+          "The Kitchen Letters",
+          "The Kitchen Tide",
+          "The Lantern Bridge",
+          "The Lantern Ferry",
+          "The Lantern Harbour",
+          "The Lantern Ledger",
+          "The Lantern Station",
+          "The Ledger Crossing",
+          "The Ledger Ledger",
+          "The Ledger Letters",
+          "The Ledger Mirror",
+          "The Ledger Station",
+          "The Ledger Winter",
+          "The Letters Archive",
+          "The Letters Garden",
+          "The Letters Lantern",
+          "The Letters Letters",
+          "The Letters Mirror",
+          "The Lighthouse Bridge",
+          "The Lighthouse Garden",
+          "The Lighthouse Lantern",
+          "The Lighthouse Station",
+          "The Mirror Lighthouse",
+          "The Mirror Return",
+          "The Mirror Signal",
+          "The Mirror Winter",
+          "The Morning Garden",
+          "The Orchard Ferry",
+          "The Orchard Harbour",
+          "The Orchard Morning",
+          "The Orchard Orchard",
+          "The Orchard Signal",
+          "The Orchard Station",
+          "The Quarry Harbour",
+          "The Quarry Signal",
+          "The Return Archive",
+          "The Return Kitchen",
+          "The Return Ledger",
+          "The Return Mirror",
+          "The Return Orchard",
+          "The Return Quarry",
+          "The Return Winter",
+          "The Signal Morning",
+          "The Signal Orchard",
+          "The Signal Winter",
+          "The Station Crossing",
+          "The Station Ledger",
+          "The Tide Archive",
+          "The Tide Crossing",
+          "The Tide Harbour",
+          "The Tide Quarry",
+          "The Tide Return",
+          "The Winter Harbour",
+          "The Winter Lighthouse",
+          "The Winter Signal",
+          "The Winter Winter"
+        ],
+        "unicode_samples": [
+          "latin-accents",
+          "decomposed-accent",
+          "greek",
+          "cyrillic",
+          "cjk",
+          "right-to-left",
+          "emoji",
+          "emoji-zwj",
+          "soft-hyphen",
+          "no-break-space",
+          "zero-width-space",
+          "typography",
+          "ligature",
+          "supplementary-plane"
+        ],
+        "heading_levels": "Chapter = Heading 1",
+        "txt_heading_lines": "Lines that start with “Chapter ” or “Part ”"
+      },
+      "files": {
+        "synthetic-1m.txt": {
+          "path": "synthetic/synthetic-1m.txt",
+          "bytes": 6481802,
+          "sha256": "03da5eb4728ab1708d6633829e165bde863b48dcec8fdafa12b0ada7bfcf0b21"
+        },
+        "synthetic-1m.docx": {
+          "path": "synthetic/synthetic-1m.docx",
+          "bytes": 2974539,
+          "sha256": "7105ad6b89d53db859e76429757aeab0bda6483b715222094e341445241cffb6"
+        }
+      }
+    }
+  ]
+}
